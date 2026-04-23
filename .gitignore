@@ -1,0 +1,10 @@
+# Ignore models
+*.pkl
+*.h5
+
+# Ignore virtual env
+venv/
+
+# Cache
+__pycache__/
+*.pyc
